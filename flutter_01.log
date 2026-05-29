@@ -1,0 +1,81 @@
+Flutter crash report.
+Please report a bug at https://github.com/flutter/flutter/issues.
+
+## command
+
+flutter analyze
+
+## exception
+
+_Exception: Exception: analysis server exited with code 64 and output:
+[stderr] Project
+[stderr]   build       Build a Dart application including code assets.
+[stderr]   compile     Compile Dart to various formats.
+[stderr]   create      Create a new Dart project.
+[stderr]   pub         Work with packages.
+[stderr]   run         Run a Dart program from a file or a local package.
+[stderr]   test        Run tests for a project.
+[stderr] 
+[stderr] Source code
+[stderr]   analyze     Analyze Dart code in a directory.
+[stderr]   doc         Generate API documentation for Dart projects.
+[stderr]   fix         Apply automated fixes to Dart source code.
+[stderr]   format      Idiomatically format Dart source code.
+[stderr] 
+[stderr] Tools
+[stderr]   devtools    Open DevTools (optionally connecting to an existing application).
+[stderr]   info        Show diagnostic information about the installed tooling.
+[stderr] 
+[stderr] Run "dart help <command>" for more information about a command.
+[stderr] See https://dart.dev/tools/dart-tool for detailed documentation.
+
+```
+```
+
+## flutter doctor
+
+```
+[32m[✓][39m Flutter (Channel stable, 3.41.6, on macOS 26.3.1 25D771280a darwin-arm64, locale ru-KZ) [945ms]
+    [32m•[39m Flutter version 3.41.6 on channel stable at /Users/bekasyl/develop/flutter
+    [32m•[39m Upstream repository https://github.com/flutter/flutter.git
+    [32m•[39m Framework revision db50e20168 (9 weeks ago), 2026-03-25 16:21:00 -0700
+    [32m•[39m Engine revision 425cfb54d0
+    [32m•[39m Dart version 3.11.4
+    [32m•[39m DevTools version 2.54.2
+    [32m•[39m Feature flags: enable-web, enable-linux-desktop, enable-macos-desktop, enable-windows-desktop, enable-android,
+      enable-ios, cli-animations, enable-native-assets, omit-legacy-version-file, enable-lldb-debugging,
+      enable-uiscene-migration
+
+[32m[✓][39m Android toolchain - develop for Android devices (Android SDK version 36.1.0) [3,2s]
+    [32m•[39m Android SDK at /Users/bekasyl/Library/Android/sdk
+    [32m•[39m Emulator version 36.5.10.0 (build_id 15081367) (CL:N/A)
+    [32m•[39m Platform android-36.1, build-tools 36.1.0
+    [32m•[39m Java binary at: /Applications/Android Studio.app/Contents/jbr/Contents/Home/bin/java
+      This is the JDK bundled with the latest Android Studio installation on this machine.
+      To manually set the JDK path, use: `flutter config --jdk-dir="path/to/jdk"`.
+    [32m•[39m Java version OpenJDK Runtime Environment (build 21.0.10+-117844308-b1163.108)
+    [32m•[39m All Android licenses accepted.
+
+[32m[✓][39m Xcode - develop for iOS and macOS (Xcode 26.4) [1 882ms]
+    [32m•[39m Xcode at /Applications/Xcode.app/Contents/Developer
+    [32m•[39m Build 17E192
+    [32m•[39m CocoaPods version 1.16.2
+
+[32m[✓][39m Chrome - develop for the web [5ms]
+    [32m•[39m Chrome at /Applications/Google Chrome.app/Contents/MacOS/Google Chrome
+
+[32m[✓][39m Connected device (5 available) [7,7s]
+    [32m•[39m sdk gphone64 arm64 (mobile)          • emulator-5554             • android-arm64  • Android 14 (API 34) (emulator)
+    [32m•[39m bekasyl's iPhone (wireless) (mobile) • 00008110-001A5D493E21A01E • ios            • iOS 18.5 22F76
+    [32m•[39m iPhone(Kundyz) (wireless) (mobile)   • 00008110-000451AA3E0BA01E • ios            • iOS 18.6.2 22G100
+    [32m•[39m macOS (desktop)                      • macos                     • darwin-arm64   • macOS 26.3.1 25D771280a darwin-arm64
+    [32m•[39m Chrome (web)                         • chrome                    • web-javascript • Google Chrome 148.0.7778.179
+    [33m![39m Error: Browsing on the local area network for iPhone(Koma). Ensure the device is unlocked and attached with a cable or
+      associated with the same local area network as this Mac.
+      The device must be opted into Developer Mode to connect wirelessly. (code -27)
+
+[32m[✓][39m Network resources [1 072ms]
+    [32m•[39m All expected network resources are available.
+
+[32m•[39m No issues found!
+```

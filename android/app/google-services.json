@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "828998934516",
+    "project_id": "studyduel-9389a",
+    "storage_bucket": "studyduel-9389a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:828998934516:android:338d89d5cd511c227823a1",
+        "android_client_info": {
+          "package_name": "com.example.studyduel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARmJvt4ir_jwG4wc3oW6x2SGvYqjcYFYM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

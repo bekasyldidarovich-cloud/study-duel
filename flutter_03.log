@@ -1,0 +1,60 @@
+Flutter crash report.
+Please report a bug at https://github.com/flutter/flutter/issues.
+
+## command
+
+flutter analyze
+
+## exception
+
+_Exception: Exception: analysis server exited with code 255 and output:
+[stderr] /Users/bekasyl/develop/flutter/bin/cache/dart-sdk/bin/snapshots/analysis_server.dart.snapshot is an AOT snapshot and should be run with 'dartaotruntime'
+
+```
+```
+
+## flutter doctor
+
+```
+[✓] Flutter (Channel stable, 3.41.6, on macOS 26.3.1 25D771280a darwin-arm64, locale ru-KZ) [566ms]
+    • Flutter version 3.41.6 on channel stable at /Users/bekasyl/develop/flutter
+    • Upstream repository https://github.com/flutter/flutter.git
+    • Framework revision db50e20168 (9 weeks ago), 2026-03-25 16:21:00 -0700
+    • Engine revision 425cfb54d0
+    • Dart version 3.11.4
+    • DevTools version 2.54.2
+    • Feature flags: enable-web, enable-linux-desktop, enable-macos-desktop, enable-windows-desktop, enable-android, enable-ios, cli-animations, enable-native-assets, omit-legacy-version-file, enable-lldb-debugging, enable-uiscene-migration
+
+[✓] Android toolchain - develop for Android devices (Android SDK version 36.1.0) [1 629ms]
+    • Android SDK at /Users/bekasyl/Library/Android/sdk
+    • Emulator version 36.5.10.0 (build_id 15081367) (CL:N/A)
+    • Platform android-36.1, build-tools 36.1.0
+    • Java binary at: /Applications/Android Studio.app/Contents/jbr/Contents/Home/bin/java
+      This is the JDK bundled with the latest Android Studio installation on this machine.
+      To manually set the JDK path, use: `flutter config --jdk-dir="path/to/jdk"`.
+    • Java version OpenJDK Runtime Environment (build 21.0.10+-117844308-b1163.108)
+    • All Android licenses accepted.
+
+[✓] Xcode - develop for iOS and macOS (Xcode 26.4) [1 323ms]
+    • Xcode at /Applications/Xcode.app/Contents/Developer
+    • Build 17E192
+    • CocoaPods version 1.16.2
+
+[✓] Chrome - develop for the web [6ms]
+    • Chrome at /Applications/Google Chrome.app/Contents/MacOS/Google Chrome
+
+[✓] Connected device (4 available) [7,4s]
+    • sdk gphone64 arm64 (mobile)          • emulator-5554             • android-arm64  • Android 14 (API 34) (emulator)
+    • bekasyl's iPhone (wireless) (mobile) • 00008110-001A5D493E21A01E • ios            • iOS 18.5 22F76
+    • macOS (desktop)                      • macos                     • darwin-arm64   • macOS 26.3.1 25D771280a darwin-arm64
+    • Chrome (web)                         • chrome                    • web-javascript • Google Chrome 148.0.7778.179
+    ! Error: Browsing on the local area network for iPhone(Koma). Ensure the device is unlocked and attached with a cable or associated with the same local area network as this Mac.
+      The device must be opted into Developer Mode to connect wirelessly. (code -27)
+    ! Error: Browsing on the local area network for iPhone(Kundyz). Ensure the device is unlocked and attached with a cable or associated with the same local area network as this Mac.
+      The device must be opted into Developer Mode to connect wirelessly. (code -27)
+
+[✓] Network resources [3,2s]
+    • All expected network resources are available.
+
+• No issues found!
+```
